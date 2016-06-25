@@ -1,4 +1,4 @@
-A Super Nintendo emulator based on Snes9x, ported to the Wii and GameCube. The GUI is powered by [libwiigui](http://code.google.com/p/libwiigui/).
+A Super Nintendo emulator based on Snes9x, ported to the Wii and GameCube. The GUI is powered by [libwiigui](https://github.com/dborth/libwiigui).
 
 <a href='https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=dborth%40gmail%2ecom&item_name=Wii%20Emulator%20Development%20Fund&no_shipping=0&no_note=1&tax=0&currency_code=CAD&lc=CA&bn=PP%2dDonationsBF&charset=UTF%2d8'><img src='http://www.paypal.com/en_US/i/btn/btn_donate_LG.gif' /></a> If you would like to support this project, you may donate to our development fund via Paypal. Any funds donated will be used to help further development on this project, by purchasing equipment (eg: USB gecko), registering a domain name, etc.
 
@@ -19,8 +19,8 @@ We are always looking for more volunteers to help with coding, write documentati
 
 ## Getting Started ##
 
-Download the latest version (available on the right), or choose from previous available versions on the [download page](http://code.google.com/p/snes9x-gx/downloads/list).
+Download the latest version (available on the right), or choose from previous available versions on the [releases page](https://github.com/dborth/snes9xgx/releases).
 
-Find out how to install and run the emulator on the [Getting Started](http://code.google.com/p/snes9x-gx/wiki/GettingStarted) page.
+Find out how to install and run the emulator on the [Getting Started](https://github.com/dborth/snes9xgx/wiki/Getting-Started) page.
 
-You can also checkout the latest svn revision and [compile](http://code.google.com/p/snes9x-gx/wiki/Compiling) it yourself.
+You can also checkout the latest svn revision and [compile](https://github.com/dborth/snes9xgx/wiki/Compiling) it yourself.
