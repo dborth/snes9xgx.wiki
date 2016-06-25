@@ -1,6 +1,6 @@
 # Setup & Installation #
 
-Download the latest version from the [Downloads page](http://code.google.com/p/snes9x-gx/downloads/list).
+Download the latest version from the [releases page](https://github.com/dborth/snes9xgx/releases).
 
 ## Wii ##
 
