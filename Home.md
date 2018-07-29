@@ -1,7 +1,5 @@
 A Super Nintendo emulator based on Snes9x, ported to the Wii and GameCube. The GUI is powered by [libwiigui](https://github.com/dborth/libwiigui).
 
-<a href='https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=dborth%40gmail%2ecom&item_name=Wii%20Emulator%20Development%20Fund&no_shipping=0&no_note=1&tax=0&currency_code=CAD&lc=CA&bn=PP%2dDonationsBF&charset=UTF%2d8'><img src='http://www.paypal.com/en_US/i/btn/btn_donate_LG.gif' /></a> If you would like to support this project, you may donate to our development fund via Paypal. Any funds donated will be used to help further development on this project, by purchasing equipment (eg: USB gecko), registering a domain name, etc.
-
 We are always looking for more volunteers to help with coding, write documentation, translations, or anything. Contact us if you wish to help.
 
 ## Features ##
