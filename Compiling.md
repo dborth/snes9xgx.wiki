@@ -1,8 +1,4 @@
-Here's some basic instructions on compiling SNES9x GX. You don't need to be a programmer to follow these instructions but you should have some basic computer know-how. There's a few reasons you might want to do this:
-
-  1. To use the latest version of the emulator (note that beta versions may be unstable)
-  1. To access roms/saves from Windows File Sharing (SMB), without needing an SD card - just edit s9xconfig.cpp
-  1. To make your own custom changes
+Here's some basic instructions on compiling SNES9x GX. You don't need to be a developer to follow these instructions but you should have some basic computer know-how.
 
 # Instructions #
 
