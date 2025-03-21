@@ -21,7 +21,7 @@ Here's some basic instructions on compiling SNES9x GX. You don't need to be a pr
 
 Helpful Links:
 
-devkitPro Getting Started guide - https://devkitpro.org/wiki/Getting_Started
-devkitPro updater - https://github.com/devkitPro/installer/releases
-devkitPro Pacman - https://devkitpro.org/wiki/devkitPro_pacman
-libogc2 - https://github.com/extremscorner/libogc2
+* devkitPro Getting Started guide - https://devkitpro.org/wiki/Getting_Started
+* devkitPro updater - https://github.com/devkitPro/installer/releases
+* devkitPro Pacman - https://devkitpro.org/wiki/devkitPro_pacman
+* libogc2 - https://github.com/extremscorner/libogc2
