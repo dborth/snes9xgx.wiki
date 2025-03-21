@@ -2,7 +2,7 @@ Here's some basic instructions on compiling SNES9x GX. You don't need to be a de
 
 # Instructions #
 
-  1. Use the devkitPro installer to get started, install devkitPPC (Wii/GameCube)
+  1. Use the devkitPro installer to get started. Install devkitPPC (Wii/GameCube)
   1. Update using Pacman
      `pacman -Syu`
   1. Install portlibs (dependencies) using devkitPro Pacman
