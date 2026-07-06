@@ -4,16 +4,25 @@ We are always looking for more volunteers to help with coding, write documentati
 
 ## Features ##
 
-  * Based on Snes9x 1.53
-  * Wiimote, Nunchuk, Classic, and Gamecube controller support
-  * SNES Superscope, Mouse, Justifier support
-  * Cheat support
-  * Auto Load/Save Game Snapshots and SRAM
-  * Custom controller configurations
-  * SD, USB, DVD, SMB, Zip, and 7z support
-  * Autodetect PAL/NTSC
-  * 16:9 widescreen support
-  * Open Source!
+* Based on Snes9x 1.62.3 (with faster Blargg S-SMP module)
+* Wiimote, Nunchuk, Wii Classic, Wii Pro, Wii Super NES Classic,
+  Wii U Pro, and Gamecube controller support
+* Wii U GamePad support (requires homebrew injection into Wii U VC title)
+* Retrode/Xbox 360/Hornet controller support
+* Mayflash PC044 and MF105 SNES to USB adapter support
+* SNES Superscope, Mouse, Justifier support
+* Cheat support
+* Artwork (artwork, cover or screenshot) support
+* Satellaview (BS-X) support
+* Auto Load/Save Game Snapshots and SRAM
+* Custom controller configurations
+* SD, USB, DVD, SMB, Zip, and 7z support
+* Autodetect PAL/NTSC, 16:9 widescreen support
+* Original/filtered/unfiltered video modes
+* Video filters - hq2x, Scale2x, Scanlines, 2xBR, DDT
+* Turbo Mode - up to 2x the normal speed
+* Zoom option to zoom in/out
+* Open Source!
 
 ## Getting Started ##
 
