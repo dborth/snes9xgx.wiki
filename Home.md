@@ -1,33 +1,51 @@
-A Super Nintendo emulator based on Snes9x, ported to the Wii and GameCube. The GUI is powered by [libwiigui](https://github.com/dborth/libwiigui).
+# Snes9x GX
 
-We are always looking for more volunteers to help with coding, write documentation, translations, or anything. Contact us if you wish to help.
+A Super Nintendo / Super Famicom emulator for the **Nintendo GameCube**, **Wii** and **Wii U**, built on [Snes9x](http://www.snes9x.com) and the shared [libgui](https://github.com/dborth/libgui) framework.
 
-## Features ##
+The README and CHANGELOG in the repository are the single source of truth for this project, so this wiki is only a signpost to them and holds no instructions of its own. Everything below links straight to the relevant section.
 
-* Based on Snes9x 1.62.3 (with faster Blargg S-SMP module)
-* Wiimote, Nunchuk, Wii Classic, Wii Pro, Wii Super NES Classic,
-  Wii U Pro, and Gamecube controller support
-* Wii U GamePad support (requires homebrew injection into Wii U VC title)
-* Retrode/Xbox 360/Hornet controller support
-* Mayflash PC044 and MF105 SNES to USB adapter support
-* SNES Superscope, Mouse, Justifier support
-* Cheat support
-* Artwork (artwork, cover or screenshot) support
-* Satellaview (BS-X) support
-* Auto Load/Save Game Snapshots and SRAM
-* Custom controller configurations
-* SD, USB, DVD, SMB, Zip, and 7z support
-* Autodetect PAL/NTSC, 16:9 widescreen support
-* Original/filtered/unfiltered video modes
-* Video filters - hq2x, Scale2x, Scanlines, 2xBR, DDT
-* Turbo Mode - up to 2x the normal speed
-* Zoom option to zoom in/out
-* Open Source!
+## Download
 
-## Getting Started ##
+| Platform | Latest build |
+|---|---|
+| Wii / vWii | [Snes9xGX-Wii.zip](https://github.com/dborth/snes9xgx/releases/download/Pre-release/Snes9xGX-Wii.zip) |
+| GameCube | [Snes9xGX-GameCube.zip](https://github.com/dborth/snes9xgx/releases/download/Pre-release/Snes9xGX-GameCube.zip) |
+| Wii U (native, Aroma) | [Snes9xGX-WiiU.zip](https://github.com/dborth/snes9xgx/releases/download/Pre-release/Snes9xGX-WiiU.zip) |
 
-Download the latest version (available on the right), or choose from previous available versions on the [releases page](https://github.com/dborth/snes9xgx/releases).
+These are rolling builds of the latest `master` ([Nightly Builds](https://github.com/dborth/snes9xgx/blob/master/README.md#nightly-builds)). Tagged versions and the Wii forwarder channel installer are on the [releases page](https://github.com/dborth/snes9xgx/releases). Not sure which Wii U option you want (vWii, VC-style injection or native)? See the [Wii U comparison](https://github.com/dborth/snes9xgx/blob/master/README.md#wii-u).
 
-Find out how to install and run the emulator on the [Getting Started](https://github.com/dborth/snes9xgx/wiki/Getting-Started) page.
+## Install and set up
 
-You can also checkout the latest svn revision and [compile](https://github.com/dborth/snes9xgx/wiki/Compiling) it yourself.
+Snes9x GX is homebrew, so your console needs to be set up to run unsigned code first. The README walks you through it for each console:
+
+* [SD card and folder layout](https://github.com/dborth/snes9xgx/blob/master/README.md#all-platforms-sd-card--folder-layout) (all platforms)
+* [Wii](https://github.com/dborth/snes9xgx/blob/master/README.md#wii), including the forwarder channel
+* [GameCube](https://github.com/dborth/snes9xgx/blob/master/README.md#gamecube)
+* [Wii U](https://github.com/dborth/snes9xgx/blob/master/README.md#wii-u): [native Aroma build](https://github.com/dborth/snes9xgx/blob/master/README.md#native-wii-u-aroma), vWii, and VC-style injection
+* [Initial Setup](https://github.com/dborth/snes9xgx/blob/master/README.md#initial-setup)
+
+## Using it
+
+* [Features](https://github.com/dborth/snes9xgx/blob/master/README.md#features)
+* [Configuration](https://github.com/dborth/snes9xgx/blob/master/README.md#configuration): [Button Mappings](https://github.com/dborth/snes9xgx/blob/master/README.md#button-mappings), [Video](https://github.com/dborth/snes9xgx/blob/master/README.md#video), [Emulation](https://github.com/dborth/snes9xgx/blob/master/README.md#emulation), [Saving & Loading](https://github.com/dborth/snes9xgx/blob/master/README.md#saving--loading), [Menu](https://github.com/dborth/snes9xgx/blob/master/README.md#menu), [Language & Custom Fonts](https://github.com/dborth/snes9xgx/blob/master/README.md#language--custom-fonts), [Artwork](https://github.com/dborth/snes9xgx/blob/master/README.md#artwork) and [Network Shares (SMB)](https://github.com/dborth/snes9xgx/blob/master/README.md#network-shares-smb)
+* [File Browser](https://github.com/dborth/snes9xgx/blob/master/README.md#file-browser) and [Gameplay](https://github.com/dborth/snes9xgx/blob/master/README.md#gameplay)
+* [Cheats](https://github.com/dborth/snes9xgx/blob/master/README.md#cheats) - `.cht` cheat files
+* [Turbo Mode](https://github.com/dborth/snes9xgx/blob/master/README.md#turbo-mode)
+* [Satellaview (BS-X)](https://github.com/dborth/snes9xgx/blob/master/README.md#satellaview-bs-x)
+* [Importing and Exporting SRAM](https://github.com/dborth/snes9xgx/blob/master/README.md#importing-and-exporting-sram)
+
+## What's new
+
+See the [CHANGELOG](https://github.com/dborth/snes9xgx/blob/master/CHANGELOG.md) for every release, newest first.
+
+## Building from source
+
+* [Building from Source](https://github.com/dborth/snes9xgx/blob/master/README.md#building-from-source): the make commands and output files for this project.
+* [libgui Building guide](https://github.com/dborth/libgui/blob/master/doc/building.md): the full toolchain and dependency setup (devkitPro, `libogc2` / `wut`, `libsmb2`, `libmocha`, `libdvm`), shared by all of our projects.
+* [build.yml](https://github.com/dborth/snes9xgx/blob/master/.github/workflows/build.yml): the CI workflow, a complete working reference.
+
+## Help and contributing
+
+Found a bug or have a request? Open an [issue](https://github.com/dborth/snes9xgx/issues). We are always looking for volunteers to help with coding, documentation, translations, or anything else, and pull requests are welcome.
+
+See also the README's [Credits](https://github.com/dborth/snes9xgx/blob/master/README.md#credits) and [Links](https://github.com/dborth/snes9xgx/blob/master/README.md#links) sections.
